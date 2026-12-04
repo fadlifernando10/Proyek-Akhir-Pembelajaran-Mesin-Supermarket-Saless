@@ -1,0 +1,26 @@
+{
+  "varian": 2,
+  "nama": "Perlakuan Data",
+  "anggota": "(Ali Ma'sum Ajjawiyi, 2488010010)",
+  "fitur_numerik": [
+    "Unit price",
+    "Quantity",
+    "Tax 5%",
+    "Sales",
+    "cogs",
+    "gross margin percentage",
+    "gross income"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 791,
+  "mae": 1.514840722612923,
+  "rmse": 1.7532834395160175,
+  "r2": -0.0020219112331694156,
+  "r2_latih": 0.002784626700086279,
+  "cv_rata": -0.005237069195304067,
+  "cv_simpangan": 0.005617223370057084,
+  "sidik_jari_uji": "7c988e2e78ff351b",
+  "baris_dibuang": 9,
+  "persen_dibuang": 1.12,
+  "catatan": "Pencilan IQR dibuang dari data latih (9 baris, 1.1%), lalu fitur numerik diskalakan."
+}
