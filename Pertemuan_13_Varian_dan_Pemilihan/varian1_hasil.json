@@ -1,0 +1,24 @@
+{
+  "varian": 1,
+  "nama": "Dasar",
+  "anggota": "(Fadli Fernando, 2488010043)",
+  "fitur_numerik": [
+    "Unit price",
+    "Quantity",
+    "Tax 5%",
+    "Sales",
+    "cogs",
+    "gross margin percentage",
+    "gross income"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 800,
+  "mae": 1.5148107801265396,
+  "rmse": 1.7535303895056524,
+  "r2": -0.0023042007040372514,
+  "r2_latih": 0.004300435477046172,
+  "cv_rata": -0.0038229505840635227,
+  "cv_simpangan": 0.005250029831287958,
+  "sidik_jari_uji": "7c988e2e78ff351b",
+  "catatan": "Seluruh fitur numerik apa adanya, imputasi median, tanpa penskalaan dan tanpa kolom kategorik."
+}
