@@ -1,0 +1,126 @@
+{
+  "varian_terpilih": 2,
+  "nama_varian": "Perlakuan Data",
+  "anggota": "(Ali Ma'sum Ajjawiyi, 2488010010)",
+  "mae": 1.514840722612923,
+  "rmse": 1.7532834395160175,
+  "r2": -0.0020219112331694156,
+  "r2_garis_dasar": -0.0034834052496903745,
+  "sidik_jari_uji": "7c988e2e78ff351b",
+  "penskalaan_mengubah_prediksi": false,
+  "perbandingan_varian": [
+    {
+      "varian": "Garis dasar (rata-rata)",
+      "MAE": 1.5168012499999997,
+      "RMSE": 1.7545615949931765,
+      "R2": -0.0034834052496903745
+    },
+    {
+      "varian": "Dasar",
+      "MAE": 1.5148107801265396,
+      "RMSE": 1.7535303895056524,
+      "R2": -0.0023042007040372514
+    },
+    {
+      "varian": "Perlakuan Data",
+      "MAE": 1.514840722612923,
+      "RMSE": 1.7532834395160175,
+      "R2": -0.0020219112331694156
+    },
+    {
+      "varian": "Pemilihan Fitur",
+      "MAE": 1.7685124295588455,
+      "RMSE": 2.0965908567169196,
+      "R2": -0.43284869302724704
+    }
+  ],
+  "rincian_varian": {
+    "1": {
+      "varian": 1,
+      "nama": "Dasar",
+      "anggota": "(Fadli Fernando, 2488010043)",
+      "fitur_numerik": [
+        "Unit price",
+        "Quantity",
+        "Tax 5%",
+        "Sales",
+        "cogs",
+        "gross margin percentage",
+        "gross income"
+      ],
+      "fitur_kategorik": [],
+      "baris_latih": 800,
+      "mae": 1.5148107801265396,
+      "rmse": 1.7535303895056524,
+      "r2": -0.0023042007040372514,
+      "r2_latih": 0.004300435477046172,
+      "cv_rata": -0.0038229505840635227,
+      "cv_simpangan": 0.005250029831287958,
+      "sidik_jari_uji": "7c988e2e78ff351b",
+      "catatan": "Seluruh fitur numerik apa adanya, imputasi median, tanpa penskalaan dan tanpa kolom kategorik."
+    },
+    "2": {
+      "varian": 2,
+      "nama": "Perlakuan Data",
+      "anggota": "(Ali Ma'sum Ajjawiyi, 2488010010)",
+      "fitur_numerik": [
+        "Unit price",
+        "Quantity",
+        "Tax 5%",
+        "Sales",
+        "cogs",
+        "gross margin percentage",
+        "gross income"
+      ],
+      "fitur_kategorik": [],
+      "baris_latih": 791,
+      "mae": 1.514840722612923,
+      "rmse": 1.7532834395160175,
+      "r2": -0.0020219112331694156,
+      "r2_latih": 0.002784626700086279,
+      "cv_rata": -0.005237069195304067,
+      "cv_simpangan": 0.005617223370057084,
+      "sidik_jari_uji": "7c988e2e78ff351b",
+      "baris_dibuang": 9,
+      "persen_dibuang": 1.12,
+      "catatan": "Pencilan IQR dibuang dari data latih (9 baris, 1.1%), lalu fitur numerik diskalakan."
+    },
+    "3": {
+      "varian": 3,
+      "nama": "Pemilihan Fitur",
+      "anggota": "(Wahyu Ramdhani, 2488010037)",
+      "fitur_numerik": [
+        "Sales",
+        "Tax 5%",
+        "gross income",
+        "cogs"
+      ],
+      "fitur_kategorik": [
+        "Invoice ID",
+        "Branch",
+        "City",
+        "Customer type",
+        "Gender",
+        "Product line",
+        "Date",
+        "Time",
+        "Payment"
+      ],
+      "baris_latih": 800,
+      "mae": 1.7685124295588455,
+      "rmse": 2.0965908567169196,
+      "r2": -0.43284869302724704,
+      "r2_latih": 0.9999999940163672,
+      "cv_rata": -0.22725017126568597,
+      "cv_simpangan": 0.09313177482449332,
+      "sidik_jari_uji": "7c988e2e78ff351b",
+      "ambang_korelasi": 0.04,
+      "numerik_dibuang": [
+        "Unit price",
+        "Quantity",
+        "gross margin percentage"
+      ],
+      "catatan": "Fitur numerik disaring pada ambang korelasi 0.04, kolom kategorik ditambahkan lewat one-hot."
+    }
+  }
+}
