@@ -30,7 +30,7 @@ Repositori ini berisi rangkaian eksperimen pemodelan, perbandingan varian pra-pe
 
 ---
 
-## 🧪 Perbandingan Hasil Eksperimen & Pemilihan Model
+## Perbandingan Hasil Eksperimen & Pemilihan Model
 
 Seluruh varian diuji menggunakan himpunan data uji yang sama dan dibandingkan terhadap **Garis Dasar (*Baseline* Rata-rata)** sebelum memilih satu model terbaik untuk tahap produksi/aplikasi web.
 
@@ -49,7 +49,7 @@ Seluruh varian diuji menggunakan himpunan data uji yang sama dan dibandingkan te
 
 ---
 
-## 📁 Struktur Berkas Repositori
+## Struktur Berkas Repositori
 
 ```text
 ├── Pertemuan_12_Penyiapan_dan_Data_Bersama/
